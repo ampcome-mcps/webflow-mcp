@@ -14,7 +14,8 @@
     "deploy:cf": "npm run build && wrangler deploy",
     "types:cf": "wrangler types",
     "build": "tsup src/index.ts src/index.worker.ts --external=cloudflare:workers --dts --clean",
-    "build:watch": "tsup src/index.ts src/index.worker.ts --external=cloudflare:workers --dts --watch"
+    "build:watch": "tsup src/index.ts src/index.worker.ts --external=cloudflare:workers --dts --watch",
+    "prepare": "npm run build"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.8.0",
